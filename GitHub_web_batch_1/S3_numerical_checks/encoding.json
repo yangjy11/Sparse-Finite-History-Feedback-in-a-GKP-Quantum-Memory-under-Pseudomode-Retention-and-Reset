@@ -1,0 +1,110 @@
+[
+  {
+    "kind": "standard_heat_envelope_square_gkp",
+    "N": 32,
+    "Delta_envelope": 0.34,
+    "definition": "P_N exp(-Delta^2 n) sum_j |q=(2j+mu)sqrt(pi)>; symmetric orthogonalization",
+    "comb_radius": 6,
+    "comb_radius_plus2_relative_error": 1.2429424873943944e-16,
+    "raw_gram_real": [
+      [
+        1.3691352377745525,
+        0.0030994082077806483
+      ],
+      [
+        0.0030994082077806483,
+        1.362936421358991
+      ]
+    ],
+    "orthogonalization": "symmetric",
+    "isometry_error_frobenius": 3.404501584245116e-16,
+    "mean_photon_numbers": [
+      3.7699816156055848,
+      3.8912000036540455
+    ],
+    "initial_top4_worst_input": 0.004081037576385574,
+    "Delta_is_experimental_dB": false,
+    "source": "Royer2020 Eq.(1); Sivak2023 ideal comb and envelope sections"
+  },
+  {
+    "kind": "standard_heat_envelope_square_gkp",
+    "N": 320,
+    "Delta_envelope": 0.34,
+    "definition": "P_N exp(-Delta^2 n) sum_j |q=(2j+mu)sqrt(pi)>; symmetric orthogonalization",
+    "comb_radius": 11,
+    "comb_radius_plus2_relative_error": 7.948102173876117e-17,
+    "raw_gram_real": [
+      [
+        1.3695817652195563,
+        0.00297099645051815
+      ],
+      [
+        0.00297099645051815,
+        1.3636397723185198
+      ]
+    ],
+    "orthogonalization": "symmetric",
+    "isometry_error_frobenius": 4.691820477030321e-16,
+    "mean_photon_numbers": [
+      3.78118340967869,
+      3.9083877497457755
+    ],
+    "initial_top4_worst_input": 1.6604969338538912e-33,
+    "Delta_is_experimental_dB": false,
+    "source": "Royer2020 Eq.(1); Sivak2023 ideal comb and envelope sections"
+  },
+  {
+    "kind": "standard_heat_envelope_square_gkp",
+    "N": 384,
+    "Delta_envelope": 0.34,
+    "definition": "P_N exp(-Delta^2 n) sum_j |q=(2j+mu)sqrt(pi)>; symmetric orthogonalization",
+    "comb_radius": 12,
+    "comb_radius_plus2_relative_error": 7.94810217160776e-17,
+    "raw_gram_real": [
+      [
+        1.3695817652195563,
+        0.002970996450518048
+      ],
+      [
+        0.002970996450518048,
+        1.36363977231852
+      ]
+    ],
+    "orthogonalization": "symmetric",
+    "isometry_error_frobenius": 6.28859687971524e-16,
+    "mean_photon_numbers": [
+      3.7811834096786936,
+      3.9083877497457795
+    ],
+    "initial_top4_worst_input": 2.9788273839425716e-39,
+    "Delta_is_experimental_dB": false,
+    "source": "Royer2020 Eq.(1); Sivak2023 ideal comb and envelope sections"
+  },
+  {
+    "kind": "standard_heat_envelope_square_gkp",
+    "N": 448,
+    "Delta_envelope": 0.34,
+    "definition": "P_N exp(-Delta^2 n) sum_j |q=(2j+mu)sqrt(pi)>; symmetric orthogonalization",
+    "comb_radius": 12,
+    "comb_radius_plus2_relative_error": 7.94810217160776e-17,
+    "raw_gram_real": [
+      [
+        1.3695817652195563,
+        0.002970996450518048
+      ],
+      [
+        0.002970996450518048,
+        1.36363977231852
+      ]
+    ],
+    "orthogonalization": "symmetric",
+    "isometry_error_frobenius": 6.28859687971524e-16,
+    "mean_photon_numbers": [
+      3.7811834096786936,
+      3.9083877497457795
+    ],
+    "initial_top4_worst_input": 8.755605695225846e-46,
+    "Delta_is_experimental_dB": false,
+    "source": "Royer2020 Eq.(1); Sivak2023 ideal comb and envelope sections"
+  }
+]

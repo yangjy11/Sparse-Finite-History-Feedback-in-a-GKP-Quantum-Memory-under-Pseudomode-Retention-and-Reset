@@ -1,0 +1,44 @@
+{
+  "environment": "reset",
+  "case": "taas_2",
+  "N_C": 10,
+  "N_P": 2,
+  "rows": [
+    {
+      "half_round": 1,
+      "full_records": 2,
+      "suffix_classes": 2,
+      "frobenius_difference": 0.0
+    },
+    {
+      "half_round": 2,
+      "full_records": 4,
+      "suffix_classes": 4,
+      "frobenius_difference": 0.0
+    },
+    {
+      "half_round": 3,
+      "full_records": 8,
+      "suffix_classes": 8,
+      "frobenius_difference": 0.0
+    },
+    {
+      "half_round": 4,
+      "full_records": 16,
+      "suffix_classes": 8,
+      "frobenius_difference": 4.8392314866762624e-17
+    },
+    {
+      "half_round": 5,
+      "full_records": 32,
+      "suffix_classes": 8,
+      "frobenius_difference": 5.878208678138977e-16
+    },
+    {
+      "half_round": 6,
+      "full_records": 64,
+      "suffix_classes": 8,
+      "frobenius_difference": 7.191463852169019e-16
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Validated CPU environment: Python 3.12.14, Windows x86-64.
+# Cross-platform Python entry point; Linux execution was not tested in this
+# release. PyTorch/CUDA are not needed.
+numpy==2.3.5
+scipy==1.16.1
+matplotlib==3.10.7

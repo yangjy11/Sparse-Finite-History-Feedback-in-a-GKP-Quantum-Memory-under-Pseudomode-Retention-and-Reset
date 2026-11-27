@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "synthetic_failure": false,
+      "passed": true
+    },
+    {
+      "synthetic_failure": true,
+      "passed": true
+    },
+    {
+      "real_completed_artifact_import": true,
+      "tamper_rejected": true,
+      "passed": true
+    }
+  ],
+  "new_large_gpu_experiments_run": false
+}

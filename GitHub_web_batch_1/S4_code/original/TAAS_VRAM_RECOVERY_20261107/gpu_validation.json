@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "env": "retained",
+      "kind": "taas",
+      "curve_error": 0.0,
+      "peak_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "env": "retained",
+      "kind": "fixed",
+      "curve_error": 0.0,
+      "peak_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "env": "retained",
+      "kind": "idle",
+      "curve_error": 0.0,
+      "peak_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "env": "reset",
+      "kind": "taas",
+      "curve_error": 0.0,
+      "peak_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "env": "reset",
+      "kind": "fixed",
+      "curve_error": 0.0,
+      "peak_error": 0.0,
+      "weight_error": 0.0
+    },
+    {
+      "env": "reset",
+      "kind": "idle",
+      "curve_error": 0.0,
+      "peak_error": 0.0,
+      "weight_error": 0.0
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "target_size_tested": false,
+  "medium_N64_P4_peak_allocated_bytes": {
+    "FastCoordinate": 201464832,
+    "StreamCoordinate": 82254848
+  },
+  "medium_curve_error": 0.0
+}

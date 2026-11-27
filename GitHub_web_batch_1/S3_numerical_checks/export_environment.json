@@ -1,0 +1,15 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-5.15.0-176-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.1",
+    "torch": "2.8.0+cu128",
+    "matplotlib": "3.10.7"
+  },
+  "gpu": null,
+  "project": "TAAS_FAST_FROZEN_VALIDATION_20261103",
+  "final_result_status": "numerical_acceptance_passed=True",
+  "checkpoints_requested": false,
+  "archived_files": 2149
+}

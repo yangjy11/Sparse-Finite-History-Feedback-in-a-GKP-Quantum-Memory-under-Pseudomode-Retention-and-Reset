@@ -1,0 +1,9 @@
+environment,method,n,threshold,mean_T,sd_T
+retained,taas,3,0.8,187.84497070105593,2.224107882957731
+retained,standard_sbs,1,0.8,166.57474850836573,
+retained,taas_history_zero,3,0.8,174.55672165955013,13.905652167955198
+retained,no_qec_same_time,1,0.8,37.014791921495956,
+reset,taas,3,0.8,185.82031459641283,0.5206335599345472
+reset,standard_sbs,1,0.8,165.4178080505283,
+reset,taas_history_zero,3,0.8,165.34699490484874,0.06277010149953068
+reset,no_qec_same_time,1,0.8,45.71123008062622,

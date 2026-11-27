@@ -1,0 +1,53 @@
+{
+  "release": "TAAS_QEC_FORMAL_GPU_TORCH280_CU128_20261030",
+  "parent_release": "TAAS_QEC_FORMAL_CPU_3SEEDS24_20261029",
+  "parent_zip_sha256": "6f214ff700a81b4af0a2f8abd3657b4f261c8773e40942ed39ccfcbae93ac7f3",
+  "all_parent_files_retained": true,
+  "formal_configs_byte_identical": true,
+  "target": {
+    "python": "3.12",
+    "torch": "2.8.0+cu128",
+    "OS": "Ubuntu 22.04"
+  },
+  "measured_platform": "Windows-11-10.0.26200-SP0",
+  "measured_gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "science_scope": "unchanged formal protocol; alternative numerical execution backend",
+  "modified_parent_files_before_origin_update": {
+    "controlled_compare/physics.py": {
+      "parent_sha256": "65cbc7b5450522b9805053d24a548923a3be2c7fc34ec87820e5f272b0968820",
+      "new_sha256": "02936612b7234a29df91e873642a36e368d9f9a87ef7dabfe53f406839b05536"
+    },
+    "controlled_compare/run.py": {
+      "parent_sha256": "9ed47c7c90030e089c090a8bad6724778e79fe8d42e5cfa03292faf624ee44ba",
+      "new_sha256": "99b268ae3aa4d152653ab754c1702bef8485352ca83aaa4c01f3e6dad843a01c"
+    },
+    "controlled_compare/search.py": {
+      "parent_sha256": "2ca5d7d4952860b8d3723ec0fbe9b91256f760ce4698c04cb39b9fda0c3ea6a2",
+      "new_sha256": "0e566ddbc8ca277741a0b2651d2544693da5f98980d74ad296fdb1cf977a743c"
+    },
+    "formal_experiments/__init__.py": {
+      "parent_sha256": "133610ec9f31e306d6a19b4747d213de6136d6be734b2c8ee82e7de4ec5701a8",
+      "new_sha256": "0a5f6c6887682cf7d92d8ead910ab6d517db0161559dc01e837cabd12fec5100"
+    },
+    "formal_experiments/cli.py": {
+      "parent_sha256": "7fa8350e842d1e53c2f3b66094dc61df3213fac7b744693d9c9edead85169439",
+      "new_sha256": "7dacd4f0a60aa410ccc58c08af4109f310df5f1206fc4c152cb63fae4a4d17c1"
+    },
+    "formal_experiments/workflow.py": {
+      "parent_sha256": "d391004a46779302555d58e5bf239a4d751baaba4e9b7cbf8f671b0da27ba5ac",
+      "new_sha256": "04f561bd7d2ebd6502aa6bf199a7aaa21fb9b12326293efb9b4b5ad2d7b4fb60"
+    },
+    "nm_taas_s4/memory/pseudomode_channel.py": {
+      "parent_sha256": "25ee8ea1702656fa8b70910a1f0cd5f1e25f844c603a91e5a1917d6c1d9c5863",
+      "new_sha256": "1565929beb5e281d7c735530a5f86265a79c8fb06492dd29ac77e5a120cc8bd3"
+    },
+    "README.md": {
+      "parent_sha256": "bf93dbe5dca1c5814cc09f81f0f703a20dacd79dbabcc70d7b94b83384ec190e",
+      "new_sha256": "0c9cd47e1f5982403f1a4bad0d85dfd390bbb1babfaa20f6808dabb44b051727"
+    },
+    "run_formal.py": {
+      "parent_sha256": "755481e616ff719dff26ac45cd37019a6b56a696aab60b895b919a1eafb09b33",
+      "new_sha256": "ecaf7c507b8fc878fd7bdc3234f3ab3ac0e548aab029f9334e23b782ff45ef45"
+    }
+  }
+}

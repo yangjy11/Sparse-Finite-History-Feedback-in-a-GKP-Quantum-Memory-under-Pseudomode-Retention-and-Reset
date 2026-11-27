@@ -1,0 +1,110 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.79in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,tabularx,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\setlength{\emergencystretch}{2em}
+\newcommand{\file}[1]{\texttt{#1}}
+\newcommand{\mat}[1]{\mathrm{#1}}
+\begin{document}
+{\Large\bfseries Supplementary Information\par}
+\vspace{0.25em}
+{\large Sparse Finite-History Feedback in a GKP Quantum Memory under Pseudomode Retention and Reset\par}
+
+\section*{S1. Reproduction files and archived policies}
+
+The accompanying \file{SRGS\_reproduction} bundle contains the accepted full-size evaluations, frozen policies, plotting source data and simulation code. The experiment identifiers \file{taas} and \file{taas\_history\_zero} denote SRGS and history-zeroed SRGS, respectively. The manuscript's 16 plotted cases consist of six SRGS policies, six matched history-zeroed policies and four deterministic baselines. The Appendix D audit additionally covers six restricted-feature cases, stored as \file{taas\_mf}.
+
+\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}X@{}}
+\toprule
+Bundle directory & Contents and manuscript correspondence\\
+\midrule
+\file{S1\_policies} & Per-environment search configurations, the 61-entry dictionary, search counts and six full-precision frozen rules for Eqs.~(4)--(5), Fig.~1(d), Appendix C and Table III.\\[0.3em]
+\file{S2\_figure\_data} & Individual and aggregate values for Figs.~2--4 and Tables II and IV, including seed-resolved curves, crossings and paired differences.\\[0.3em]
+\file{S3\_numerical\_checks} & Accepted raw evaluations, gate-internal population diagnostics, per-case hashes, cutoff contracts, run metadata and audit records for Table I, Appendices A, B and D, and Tables V--VI.\\[0.3em]
+\file{S4\_code} & Original simulation, search, audit and plotting code with command-line entry points for rebuilding the tables and replaying physical simulations.\\
+\bottomrule
+\end{tabularx}
+
+The original run records identify the search cutoffs $(N_C,N_P)=(32,4)$, seeds 2, 24 and 52, and the scoring order $F_e(H)$ followed by $A_e(H)$ for exact ties. Each environment--seed run evaluated 24 structures, issued 336 candidate requests and archived 312 structure--coefficient evaluations. The history-zeroed case uses the corresponding full policy's coefficients with its two earlier readouts set to zero.
+
+\section*{S2. Observation grids and numerical results}
+
+The 16 curves contain 77 observation times each, comprising initialization and 76 half-cycle readouts. The Fig.~2 display ends at $t=350$, and the source tables retain the full horizon $H=369.1$. The $A_e(H)$ integration and the auxiliary $\bar{F}_6$ crossing use the 39-point complete-cycle grid. Figures 3 and 4 use the 77-point grid. The rebuild locates the first observation strictly below each threshold and interpolates linearly between adjacent observations. For optimized policies, crossings and paired differences are evaluated by seed before reporting the mean and sample standard deviation. Each deterministic baseline contributes one crossing per condition.
+
+The source data recovered all 48 individual entanglement-fidelity crossings in Fig.~3 and all 24 aggregate axis crossings used in Fig.~4. The source tables also provide the 48 underlying case--axis crossings before aggregation.
+\newpage
+\section*{S3. Numerical convergence and Choi checks}
+
+The archived acceptance record covers 22 main cases and 138 completed settings. The latter include the principal cutoff and partition comparisons and the diagnostic-sampling refinements used to monitor gate-internal populations. Table~\ref{tab:cutoff} reports maxima over the 22 cases, measured relative to each case's main setting.
+
+\begin{table}[h!]
+\centering
+\caption{Absolute changes in entanglement fidelity across the archived refinement comparisons. The trajectory maximum uses the 77 observation times.}
+\label{tab:cutoff}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Refinement & $\max_{\mathrm{case}}|\Delta F_e(H)|$ & $\max_{\mathrm{case},h}|\Delta F_e(t_h)|$\\
+\midrule
+Cavity cutoff       & $4.48\times10^{-11}$ & $4.48\times10^{-11}$\\
+Pseudomode cutoff   & $3.92\times10^{-12}$ & $4.04\times10^{-12}$\\
+Joint cutoff        & $4.40\times10^{-11}$ & $4.40\times10^{-11}$\\
+Propagation partitions & $1.16\times10^{-13}$ & $1.16\times10^{-13}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the retained sBs baseline, raising $N_C$ from 320 to 384 at $N_P=4$ changed $F_e(H)$ by $2.01\times10^{-13}$ and $T_{0.80}^{[F_e]}$ by $7.37\times10^{-11}$. Under reset at seed 24, the paired SRGS-minus-history-zeroed threshold difference at $(384,4)$ is $20.12965710$ simulation time units. Moving both policies to $(448,8)$ changes that difference by $-2.94\times10^{-10}$. The case-resolved tables contain both policies' standalone changes, along with the pseudomode-only, cavity-only and partition comparisons.
+
+\paragraph{Erasure-flagged Choi operator.}
+The saved evaluator diagnostics give the trace, Hermiticity residual, minimum eigenvalue and trace-preservation residual of $J_{\rm flag}$ at each observation time. Across the 22 main cases and 77 observations per case, the largest trace-preservation residual is $1.09\times10^{-13}$ and the minimum eigenvalue is $-1.69\times10^{-16}$. Both departures are within the stated tolerance $2\times10^{-10}$. The retained sBs baseline gives $3.93\times10^{-14}$ and $-2.44\times10^{-17}$, respectively.
+
+\paragraph{Code-projected Choi block.}
+Let $s_{+P}$ and $s_{-P}$ be the saved populations in the code space for the two input eigenstates of Pauli axis $P$. For a projection without renormalization, they are expectation values of the survival effect $E$ on the input. In the computational basis,
+\[
+E=p_{\rm code}I+\sum_{P=X,Y,Z}b_P P,\qquad b_P=\tfrac12(s_{+P}-s_{-P}),\qquad
+\operatorname{Tr}_{L_{\rm out}}J_{\rm code}=\tfrac12 E^{\mathsf T}.
+\]
+Here $p_{\rm code}$ is the code-space population for the maximally mixed input. The eigenvalues of $E^{\mathsf T}$ are $p_{\rm code}\pm\|\mathbf b\|_2$, so Eq.~(D10) follows as
+\[
+r_{\rm TNI}=\max\bigl(0,\,(p_{\rm code}-1+\|\mathbf b\|_2)/2\bigr).
+\]
+The reconstructed residual is zero at every nonzero observation in the 22 cases. At initialization its maximum is $3.01\times10^{-16}$. The manuscript reports $3.33\times10^{-16}$ at initialization. Both values are at the scale of floating-point rounding, and the unrounded matrix-based value is unverified from the scalar archive. The formal run's \file{chois} fields are empty, and the archive also omits the time-resolved $\rho_{RC}$. Numerical eigenvalue checks therefore refer to $J_{\rm flag}$. The unprojected state's positivity follows from the exact completely positive channel model described in Appendices B and D.
+\newpage
+\section*{S4. Reproduction procedures}
+
+\paragraph{Rebuild from recorded results.}
+From the extracted \file{SRGS\_reproduction} directory, run the following with Python 3.12 or the archived runtime. The command uses only the Python standard library.
+\begin{verbatim}
+python S4_code/rebuild.py --out ../reproduced
+\end{verbatim}
+The script checks the evaluation and snapshot SHA-256 values for all 138 settings, cross-checks the formal acceptance report against the per-case diagnostics and tests the link between each full and history-zeroed policy. The listed output directory contains regenerated source tables, numerical diagnostics and policy records. The original plotting scripts and their documented command-line arguments are in the bundle.
+
+\paragraph{Check the implementation on CPU.}
+The code bundle includes the original runtime requirements and the following standalone validations.
+\begin{verbatim}
+python S4_code/run_simulation.py encoding --out ../encoding.json
+python S4_code/run_simulation.py branch-check --environment retained \
+    --out ../branch_retained.json
+python S4_code/run_simulation.py branch-check --environment reset \
+    --out ../branch_reset.json
+python S4_code/run_simulation.py smoke --environment reset --case taas_2 \
+    --out ../smoke.json
+\end{verbatim}
+The encoding mode checks the orthonormalized code basis in Appendix A. The branch check compares all 64 records after six half-cycles with the eight exact suffix classes in Appendix B. The largest state differences in the retained and reset checks are $5.49\times10^{-16}$ and $7.19\times10^{-16}$, respectively. The reduced smoke run saves code Choi matrices and compares their partial traces with the six-population formula for Eq.~(D10).
+
+\paragraph{Replay the search and full-size dynamics.}
+The archived GPU runtime uses Python 3.12.3, NumPy 2.3.5, SciPy 1.16.1 and PyTorch 2.8.0 with CUDA 12.8. The following examples run one search and one joint-cutoff reference evaluation from the archived initial conditions, with outputs in separate paths.
+\begin{verbatim}
+python S4_code/run_simulation.py search --environment retained --seed 2 \
+    --out ../search_retained_2
+python S4_code/run_simulation.py paper --environment reset --case taas_24 \
+    --setting corner --out ../gpu_replay
+\end{verbatim}
+Changing the case and setting selects the corresponding archived evaluation dimensions. Full-size settings use the archived GPU evaluator, including the streamed path for large joint states. For this supplement, the data-only rebuild and reduced CPU examples were executed. The full-size convergence values come from the archived runs, and the complete CUDA search and propagation were not rerun.
+
+\paragraph{Data and code availability.}
+The supplementary archive supplies the run contracts, search and evaluation code, frozen policy parameters, archived scalar outputs and regenerated source tables. Its provenance record identifies the input manuscript and the AutoDL archive by SHA-256. The bundle has no assigned public repository accession.
+\end{document}

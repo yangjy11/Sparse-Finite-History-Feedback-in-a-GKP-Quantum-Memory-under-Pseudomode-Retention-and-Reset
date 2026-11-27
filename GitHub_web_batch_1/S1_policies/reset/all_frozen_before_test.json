@@ -1,0 +1,936 @@
+[
+  {
+    "method": "taas",
+    "outer_seed": 2,
+    "architecture": [
+      6,
+      60,
+      20
+    ],
+    "params": [
+      -0.2597438256640844,
+      -0.8438797758706384,
+      0.36742964990003535
+    ],
+    "validation_summary": {
+      "process_fidelity_time_area": 0.8052246913786354,
+      "tail_process_fidelity_time_mean": 0.7334911813336066,
+      "final_entanglement_fidelity": 0.7073685813686723,
+      "final_average_fidelity_unconditional": 0.768818776589569,
+      "final_true_leakage": 0.10828083296864088,
+      "max_true_leakage": 0.10828087137429976,
+      "evaluation_horizon_time": 369.1,
+      "finite_window_threshold_retention_time": 271.20715457934796,
+      "right_censored": false,
+      "threshold": 0.8,
+      "time_unit": "simulation_time_unit",
+      "normalized_lifetime": 0.7347796114314493,
+      "tail_mean_fidelity": 0.7862339940124778,
+      "mean_stabilizer_xz": 0.5743366428350001,
+      "lifetime_threshold": 0.8,
+      "tail_fraction": 0.3,
+      "threshold_crossing_observation_bracket": [
+        271.1,
+        280.90000000000003
+      ],
+      "threshold_time_semantics": "first crossing of the ensemble six-state mean process curve, linearly interpolated between allowed complete-cycle readouts; not mean conditional-trajectory lifetime",
+      "threshold_sensitivity": {
+        "0.7": {
+          "finite_window_threshold_retention_time": 369.1,
+          "right_censored": true,
+          "threshold": 0.7,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.8": {
+          "finite_window_threshold_retention_time": 271.20715457934796,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.9": {
+          "finite_window_threshold_retention_time": 25.769369928763677,
+          "right_censored": false,
+          "threshold": 0.9,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "six_state_retention": {
+        "zero": {
+          "finite_window_threshold_retention_time": 337.6396214152036,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "one": {
+          "finite_window_threshold_retention_time": 344.1846215350086,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus": {
+          "finite_window_threshold_retention_time": 336.92914778690937,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus": {
+          "finite_window_threshold_retention_time": 329.1558263162477,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus_i": {
+          "finite_window_threshold_retention_time": 190.6995930164884,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus_i": {
+          "finite_window_threshold_retention_time": 190.6981150043803,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "shortest_six_state_retention_time": 190.6981150043803,
+      "worst_six_is_global_worst_input": false,
+      "metric_phase": "complete_cycle_post_measurement_fixed_decoder_frame",
+      "primary_readout_half_rounds": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76
+      ],
+      "control_mean_square": 5.302979190926429e-05,
+      "control_max_abs": 0.02531639327611915,
+      "max_pseudomode_top1_population": 0.0,
+      "max_pseudomode_top1_population_worst_logical_input": 0.0
+    },
+    "selection": {
+      "version": "fe_terminal_v1",
+      "training_reward": "J = final_entanglement_fidelity = F_e(H)",
+      "selection_rule": "fe_then_ae_exact",
+      "selection_tolerance": 0.0,
+      "auxiliary": "A_e(H) breaks exact F_e(H) ties only; no weighted trade-off",
+      "readout": "unconditional fixed-decoder complete-cycle process; no postselection",
+      "execution_information": "unchanged measurement-record-only policy; fidelity is an offline score",
+      "legacy_lts_reward": "diagnostic only; never a training or selection objective"
+    },
+    "frozen_unix": 1793401037.0939744,
+    "selected_at_N": 32,
+    "objective_profile": "fe_terminal_v1"
+  },
+  {
+    "method": "taas_mf",
+    "outer_seed": 2,
+    "architecture": [
+      13,
+      15
+    ],
+    "params": [
+      -0.07980896679550573,
+      0.6830740398122266
+    ],
+    "validation_summary": {
+      "process_fidelity_time_area": 0.8073190129269395,
+      "tail_process_fidelity_time_mean": 0.7368636844081154,
+      "final_entanglement_fidelity": 0.7110803238276765,
+      "final_average_fidelity_unconditional": 0.7716764823511966,
+      "final_true_leakage": 0.10713120060177872,
+      "max_true_leakage": 0.10713122798642438,
+      "evaluation_horizon_time": 369.1,
+      "finite_window_threshold_retention_time": 278.64533553052047,
+      "right_censored": false,
+      "threshold": 0.8,
+      "time_unit": "simulation_time_unit",
+      "normalized_lifetime": 0.7549318220821469,
+      "tail_mean_fidelity": 0.7888654822098142,
+      "mean_stabilizer_xz": 0.5797655644891174,
+      "lifetime_threshold": 0.8,
+      "tail_fraction": 0.3,
+      "threshold_crossing_observation_bracket": [
+        271.1,
+        280.90000000000003
+      ],
+      "threshold_time_semantics": "first crossing of the ensemble six-state mean process curve, linearly interpolated between allowed complete-cycle readouts; not mean conditional-trajectory lifetime",
+      "threshold_sensitivity": {
+        "0.7": {
+          "finite_window_threshold_retention_time": 369.1,
+          "right_censored": true,
+          "threshold": 0.7,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.8": {
+          "finite_window_threshold_retention_time": 278.64533553052047,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.9": {
+          "finite_window_threshold_retention_time": 27.1327653009535,
+          "right_censored": false,
+          "threshold": 0.9,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "six_state_retention": {
+        "zero": {
+          "finite_window_threshold_retention_time": 353.40607177215327,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "one": {
+          "finite_window_threshold_retention_time": 348.2476440705838,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus": {
+          "finite_window_threshold_retention_time": 339.3336063880556,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus": {
+          "finite_window_threshold_retention_time": 346.8609040440497,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus_i": {
+          "finite_window_threshold_retention_time": 195.31521916656473,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus_i": {
+          "finite_window_threshold_retention_time": 195.31925101695137,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "shortest_six_state_retention_time": 195.31521916656473,
+      "worst_six_is_global_worst_input": false,
+      "metric_phase": "complete_cycle_post_measurement_fixed_decoder_frame",
+      "primary_readout_half_rounds": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76
+      ],
+      "control_mean_square": 2.800418773300845e-05,
+      "control_max_abs": 0.0204922211943668,
+      "max_pseudomode_top1_population": 0.0,
+      "max_pseudomode_top1_population_worst_logical_input": 0.0
+    },
+    "selection": {
+      "version": "fe_terminal_v1",
+      "training_reward": "J = final_entanglement_fidelity = F_e(H)",
+      "selection_rule": "fe_then_ae_exact",
+      "selection_tolerance": 0.0,
+      "auxiliary": "A_e(H) breaks exact F_e(H) ties only; no weighted trade-off",
+      "readout": "unconditional fixed-decoder complete-cycle process; no postselection",
+      "execution_information": "unchanged measurement-record-only policy; fidelity is an offline score",
+      "legacy_lts_reward": "diagnostic only; never a training or selection objective"
+    },
+    "frozen_unix": 1793406296.840592,
+    "selected_at_N": 32,
+    "objective_profile": "fe_terminal_v1"
+  },
+  {
+    "method": "taas",
+    "outer_seed": 24,
+    "architecture": [
+      43,
+      60
+    ],
+    "params": [
+      0.347401178877183,
+      -0.42116255970190464
+    ],
+    "validation_summary": {
+      "process_fidelity_time_area": 0.8050922444197635,
+      "tail_process_fidelity_time_mean": 0.7349805778121589,
+      "final_entanglement_fidelity": 0.7096299026781602,
+      "final_average_fidelity_unconditional": 0.7684133929833087,
+      "final_true_leakage": 0.11401962640638763,
+      "max_true_leakage": 0.11401964155239241,
+      "evaluation_horizon_time": 369.1,
+      "finite_window_threshold_retention_time": 267.09313942924086,
+      "right_censored": false,
+      "threshold": 0.8,
+      "time_unit": "simulation_time_unit",
+      "normalized_lifetime": 0.7236335394994333,
+      "tail_mean_fidelity": 0.7853139232573508,
+      "mean_stabilizer_xz": 0.5901613790728107,
+      "lifetime_threshold": 0.8,
+      "tail_fraction": 0.3,
+      "threshold_crossing_observation_bracket": [
+        261.30000000000007,
+        271.1
+      ],
+      "threshold_time_semantics": "first crossing of the ensemble six-state mean process curve, linearly interpolated between allowed complete-cycle readouts; not mean conditional-trajectory lifetime",
+      "threshold_sensitivity": {
+        "0.7": {
+          "finite_window_threshold_retention_time": 369.1,
+          "right_censored": true,
+          "threshold": 0.7,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.8": {
+          "finite_window_threshold_retention_time": 267.09313942924086,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.9": {
+          "finite_window_threshold_retention_time": 27.849180278200222,
+          "right_censored": false,
+          "threshold": 0.9,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "six_state_retention": {
+        "zero": {
+          "finite_window_threshold_retention_time": 334.8425281285794,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "one": {
+          "finite_window_threshold_retention_time": 340.5387885790228,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus": {
+          "finite_window_threshold_retention_time": 335.49317417200285,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus": {
+          "finite_window_threshold_retention_time": 328.1455965975587,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus_i": {
+          "finite_window_threshold_retention_time": 189.75320079340722,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus_i": {
+          "finite_window_threshold_retention_time": 189.7590602375287,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "shortest_six_state_retention_time": 189.75320079340722,
+      "worst_six_is_global_worst_input": false,
+      "metric_phase": "complete_cycle_post_measurement_fixed_decoder_frame",
+      "primary_readout_half_rounds": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76
+      ],
+      "control_mean_square": 1.7273263954751908e-05,
+      "control_max_abs": 0.012634876791057138,
+      "max_pseudomode_top1_population": 0.0,
+      "max_pseudomode_top1_population_worst_logical_input": 0.0
+    },
+    "selection": {
+      "version": "fe_terminal_v1",
+      "training_reward": "J = final_entanglement_fidelity = F_e(H)",
+      "selection_rule": "fe_then_ae_exact",
+      "selection_tolerance": 0.0,
+      "auxiliary": "A_e(H) breaks exact F_e(H) ties only; no weighted trade-off",
+      "readout": "unconditional fixed-decoder complete-cycle process; no postselection",
+      "execution_information": "unchanged measurement-record-only policy; fidelity is an offline score",
+      "legacy_lts_reward": "diagnostic only; never a training or selection objective"
+    },
+    "frozen_unix": 1793403363.516654,
+    "selected_at_N": 32,
+    "objective_profile": "fe_terminal_v1"
+  },
+  {
+    "method": "taas_mf",
+    "outer_seed": 24,
+    "architecture": [
+      19,
+      15,
+      5
+    ],
+    "params": [
+      -0.1474854401857977,
+      0.7476620946138601,
+      0.4650364780617092
+    ],
+    "validation_summary": {
+      "process_fidelity_time_area": 0.8072724390641799,
+      "tail_process_fidelity_time_mean": 0.7364713111705999,
+      "final_entanglement_fidelity": 0.7105157847713466,
+      "final_average_fidelity_unconditional": 0.7717743480511478,
+      "final_true_leakage": 0.1057085253892398,
+      "max_true_leakage": 0.10570858418152229,
+      "evaluation_horizon_time": 369.1,
+      "finite_window_threshold_retention_time": 279.5189817799322,
+      "right_censored": false,
+      "threshold": 0.8,
+      "time_unit": "simulation_time_unit",
+      "normalized_lifetime": 0.757298785640564,
+      "tail_mean_fidelity": 0.7890782117191557,
+      "mean_stabilizer_xz": 0.5758448730744229,
+      "lifetime_threshold": 0.8,
+      "tail_fraction": 0.3,
+      "threshold_crossing_observation_bracket": [
+        271.1,
+        280.90000000000003
+      ],
+      "threshold_time_semantics": "first crossing of the ensemble six-state mean process curve, linearly interpolated between allowed complete-cycle readouts; not mean conditional-trajectory lifetime",
+      "threshold_sensitivity": {
+        "0.7": {
+          "finite_window_threshold_retention_time": 369.1,
+          "right_censored": true,
+          "threshold": 0.7,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.8": {
+          "finite_window_threshold_retention_time": 279.5189817799322,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.9": {
+          "finite_window_threshold_retention_time": 27.03854926735831,
+          "right_censored": false,
+          "threshold": 0.9,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "six_state_retention": {
+        "zero": {
+          "finite_window_threshold_retention_time": 354.0423436862883,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "one": {
+          "finite_window_threshold_retention_time": 348.6465444160923,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus": {
+          "finite_window_threshold_retention_time": 339.4929937486419,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus": {
+          "finite_window_threshold_retention_time": 347.1416158117588,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus_i": {
+          "finite_window_threshold_retention_time": 195.41401530194156,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus_i": {
+          "finite_window_threshold_retention_time": 195.4140137049912,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "shortest_six_state_retention_time": 195.4140137049912,
+      "worst_six_is_global_worst_input": false,
+      "metric_phase": "complete_cycle_post_measurement_fixed_decoder_frame",
+      "primary_readout_half_rounds": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76
+      ],
+      "control_mean_square": 4.719135130562467e-05,
+      "control_max_abs": 0.022429862838415804,
+      "max_pseudomode_top1_population": 0.0,
+      "max_pseudomode_top1_population_worst_logical_input": 0.0
+    },
+    "selection": {
+      "version": "fe_terminal_v1",
+      "training_reward": "J = final_entanglement_fidelity = F_e(H)",
+      "selection_rule": "fe_then_ae_exact",
+      "selection_tolerance": 0.0,
+      "auxiliary": "A_e(H) breaks exact F_e(H) ties only; no weighted trade-off",
+      "readout": "unconditional fixed-decoder complete-cycle process; no postselection",
+      "execution_information": "unchanged measurement-record-only policy; fidelity is an offline score",
+      "legacy_lts_reward": "diagnostic only; never a training or selection objective"
+    },
+    "frozen_unix": 1793407165.03036,
+    "selected_at_N": 32,
+    "objective_profile": "fe_terminal_v1"
+  },
+  {
+    "method": "taas",
+    "outer_seed": 52,
+    "architecture": [
+      60,
+      33,
+      2
+    ],
+    "params": [
+      -0.6892375228780462,
+      -0.13360987576395308,
+      -0.24707651277381631
+    ],
+    "validation_summary": {
+      "process_fidelity_time_area": 0.8057776202308011,
+      "tail_process_fidelity_time_mean": 0.7340480937537278,
+      "final_entanglement_fidelity": 0.707940243816613,
+      "final_average_fidelity_unconditional": 0.7691868285151302,
+      "final_true_leakage": 0.10832000208782944,
+      "max_true_leakage": 0.10832003730694428,
+      "evaluation_horizon_time": 369.1,
+      "finite_window_threshold_retention_time": 272.2568675602744,
+      "right_censored": false,
+      "threshold": 0.8,
+      "time_unit": "simulation_time_unit",
+      "normalized_lifetime": 0.7376235913310061,
+      "tail_mean_fidelity": 0.7865922038381107,
+      "mean_stabilizer_xz": 0.5741438704707276,
+      "lifetime_threshold": 0.8,
+      "tail_fraction": 0.3,
+      "threshold_crossing_observation_bracket": [
+        271.1,
+        280.90000000000003
+      ],
+      "threshold_time_semantics": "first crossing of the ensemble six-state mean process curve, linearly interpolated between allowed complete-cycle readouts; not mean conditional-trajectory lifetime",
+      "threshold_sensitivity": {
+        "0.7": {
+          "finite_window_threshold_retention_time": 369.1,
+          "right_censored": true,
+          "threshold": 0.7,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.8": {
+          "finite_window_threshold_retention_time": 272.2568675602744,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.9": {
+          "finite_window_threshold_retention_time": 27.1357385109951,
+          "right_censored": false,
+          "threshold": 0.9,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "six_state_retention": {
+        "zero": {
+          "finite_window_threshold_retention_time": 338.21164807021125,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "one": {
+          "finite_window_threshold_retention_time": 344.6454982487676,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus": {
+          "finite_window_threshold_retention_time": 337.22423692975957,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus": {
+          "finite_window_threshold_retention_time": 329.4954666596957,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus_i": {
+          "finite_window_threshold_retention_time": 191.6349233742087,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus_i": {
+          "finite_window_threshold_retention_time": 191.6283340985376,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "shortest_six_state_retention_time": 191.6283340985376,
+      "worst_six_is_global_worst_input": false,
+      "metric_phase": "complete_cycle_post_measurement_fixed_decoder_frame",
+      "primary_readout_half_rounds": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76
+      ],
+      "control_mean_square": 3.203530977702756e-05,
+      "control_max_abs": 0.020677125686341384,
+      "max_pseudomode_top1_population": 0.0,
+      "max_pseudomode_top1_population_worst_logical_input": 0.0
+    },
+    "selection": {
+      "version": "fe_terminal_v1",
+      "training_reward": "J = final_entanglement_fidelity = F_e(H)",
+      "selection_rule": "fe_then_ae_exact",
+      "selection_tolerance": 0.0,
+      "auxiliary": "A_e(H) breaks exact F_e(H) ties only; no weighted trade-off",
+      "readout": "unconditional fixed-decoder complete-cycle process; no postselection",
+      "execution_information": "unchanged measurement-record-only policy; fidelity is an offline score",
+      "legacy_lts_reward": "diagnostic only; never a training or selection objective"
+    },
+    "frozen_unix": 1793405431.5042875,
+    "selected_at_N": 32,
+    "objective_profile": "fe_terminal_v1"
+  },
+  {
+    "method": "taas_mf",
+    "outer_seed": 52,
+    "architecture": [
+      22,
+      12,
+      13,
+      15
+    ],
+    "params": [
+      -0.14297899620345245,
+      0.007748730029563719,
+      -0.17405255830627744,
+      0.529682675500009
+    ],
+    "validation_summary": {
+      "process_fidelity_time_area": 0.8064511558780805,
+      "tail_process_fidelity_time_mean": 0.7360348579424459,
+      "final_entanglement_fidelity": 0.7103766288794972,
+      "final_average_fidelity_unconditional": 0.7702851625333458,
+      "final_true_leakage": 0.10989777015896562,
+      "max_true_leakage": 0.10989777081771157,
+      "evaluation_horizon_time": 369.1,
+      "finite_window_threshold_retention_time": 273.9674661821066,
+      "right_censored": false,
+      "threshold": 0.8,
+      "time_unit": "simulation_time_unit",
+      "normalized_lifetime": 0.7422581039883679,
+      "tail_mean_fidelity": 0.7873906490951357,
+      "mean_stabilizer_xz": 0.5838766742763438,
+      "lifetime_threshold": 0.8,
+      "tail_fraction": 0.3,
+      "threshold_crossing_observation_bracket": [
+        271.1,
+        280.90000000000003
+      ],
+      "threshold_time_semantics": "first crossing of the ensemble six-state mean process curve, linearly interpolated between allowed complete-cycle readouts; not mean conditional-trajectory lifetime",
+      "threshold_sensitivity": {
+        "0.7": {
+          "finite_window_threshold_retention_time": 369.1,
+          "right_censored": true,
+          "threshold": 0.7,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.8": {
+          "finite_window_threshold_retention_time": 273.9674661821066,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "0.9": {
+          "finite_window_threshold_retention_time": 27.286991934624577,
+          "right_censored": false,
+          "threshold": 0.9,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "six_state_retention": {
+        "zero": {
+          "finite_window_threshold_retention_time": 339.5397929329875,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "one": {
+          "finite_window_threshold_retention_time": 345.51200256834113,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus": {
+          "finite_window_threshold_retention_time": 337.9946153587928,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus": {
+          "finite_window_threshold_retention_time": 345.31835941321697,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "plus_i": {
+          "finite_window_threshold_retention_time": 193.13566106310472,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        },
+        "minus_i": {
+          "finite_window_threshold_retention_time": 193.0582493106693,
+          "right_censored": false,
+          "threshold": 0.8,
+          "time_unit": "simulation_time_unit"
+        }
+      },
+      "shortest_six_state_retention_time": 193.0582493106693,
+      "worst_six_is_global_worst_input": false,
+      "metric_phase": "complete_cycle_post_measurement_fixed_decoder_frame",
+      "primary_readout_half_rounds": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76
+      ],
+      "control_mean_square": 1.9620063115473993e-05,
+      "control_max_abs": 0.01589048026500027,
+      "max_pseudomode_top1_population": 0.0,
+      "max_pseudomode_top1_population_worst_logical_input": 0.0
+    },
+    "selection": {
+      "version": "fe_terminal_v1",
+      "training_reward": "J = final_entanglement_fidelity = F_e(H)",
+      "selection_rule": "fe_then_ae_exact",
+      "selection_tolerance": 0.0,
+      "auxiliary": "A_e(H) breaks exact F_e(H) ties only; no weighted trade-off",
+      "readout": "unconditional fixed-decoder complete-cycle process; no postselection",
+      "execution_information": "unchanged measurement-record-only policy; fidelity is an offline score",
+      "legacy_lts_reward": "diagnostic only; never a training or selection objective"
+    },
+    "frozen_unix": 1793408032.523624,
+    "selected_at_N": 32,
+    "objective_profile": "fe_terminal_v1"
+  }
+]

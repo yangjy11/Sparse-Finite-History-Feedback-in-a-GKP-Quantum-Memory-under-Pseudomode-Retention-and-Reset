@@ -1,0 +1,12 @@
+{
+  "manuscript": "Sparse Finite-History Feedback in a GKP Quantum Memory under Pseudomode Retention and Reset",
+  "manuscript_pdf_sha256": "ffa80c6a30cab9bb4f2ac55314ab3f71c851848161536aa293cdb4fd73555a72",
+  "autodl_archive": "GKP_paper_evidence.tar.gz",
+  "autodl_archive_sha256": "f13c8dbcfea1f241eb4618036b7e3dc810a498a97366dca7f7b47e9608f0f00f",
+  "release_source_files": 108,
+  "legacy_identifiers": {
+    "taas": "SRGS",
+    "taas_history_zero": "history-zeroed SRGS",
+    "taas_mf": "auxiliary restricted-feature comparator"
+  }
+}

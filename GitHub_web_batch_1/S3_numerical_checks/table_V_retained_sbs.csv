@@ -1,0 +1,2 @@
+environment,case,method,seed,setting,N_C,N_P,partitions,Fe_H,Ae_H,T_Fe_080,abs_d_Fe_H,abs_d_Ae_H,max_abs_d_Fe,max_abs_d_leakage,d_T_Fe_080,source
+retained,standard_sbs,standard_sbs,,cavity,384,4,1,0.6958049759942981,0.796299307687062,166.57474850843946,2.007283228522283e-13,5.6621374255882984e-14,2.59015031645049e-13,4.872102721265037e-12,7.3725914262468e-11,cases/retained/standard_sbs/N384_P4_Q1_S2/evaluation.json

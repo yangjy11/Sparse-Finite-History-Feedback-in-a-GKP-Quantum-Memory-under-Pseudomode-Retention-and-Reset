@@ -1,0 +1,5 @@
+# Python 3.12, Ubuntu 22.04; official torch CUDA wheel is installed separately.
+numpy==2.3.5
+scipy==1.16.1
+matplotlib==3.10.7
+torch==2.8.0
